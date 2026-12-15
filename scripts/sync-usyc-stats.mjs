@@ -1,8 +1,8 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 /**
  * Refresh Circle USYC price and yield from https://usyc.hashnote.com/api/stats
  *
- * Run: npm run sync:usyc
+ * Run: bun run sync:usyc
  */
 
 import { readFileSync, writeFileSync } from 'fs';

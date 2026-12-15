@@ -1,5 +1,5 @@
 {
-  "lastUpdatedAt": "2026-11-25T19:42:35.064Z",
+  "lastUpdatedAt": "2026-12-15T17:26:16.244Z",
   "networksSyncedAt": "2026-06-01T00:00:00.000Z",
   "assets": [
     {
@@ -8,7 +8,7 @@
       "iconSrc": "https://coin-images.coingecko.com/coins/images/54658/large/syrupUSDC.png",
       "assetName": "Syrup USDC",
       "assetClass": "cash-equivalent",
-      "price": "1.192533",
+      "price": "1.195849",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -32,8 +32,8 @@
           "price": "1.192533"
         }
       ],
-      "lastUniswapQuoteAt": "2026-11-25T19:42:35.064Z",
-      "lastQuoteChangePct": "0"
+      "lastUniswapQuoteAt": "2026-12-15T17:26:16.244Z",
+      "lastQuoteChangePct": "0.27806358398466746"
     },
     {
       "symbol": "syrupUSDT",
@@ -41,7 +41,7 @@
       "iconSrc": "https://coin-images.coingecko.com/coins/images/69514/large/syrupUSDT.png",
       "assetName": "Syrup USDT",
       "assetClass": "cash-equivalent",
-      "price": "1.150914",
+      "price": "1.153947",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -65,9 +65,9 @@
           "price": "1.150915"
         }
       ],
-      "lastUniswapQuoteAt": "2026-11-25T19:42:35.064Z",
-      "lastQuoteChangePct": "-0.00008688738959156266"
+      "lastUniswapQuoteAt": "2026-12-15T17:26:16.244Z",
+      "lastQuoteChangePct": "0.26352968162695595"
     }
   ],
-  "uniswapPricesUpdatedAt": "2026-11-25T19:42:35.064Z"
+  "uniswapPricesUpdatedAt": "2026-12-15T17:26:16.244Z"
 }

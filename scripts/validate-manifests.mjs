@@ -1,7 +1,7 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 /**
  * Validates every deployment address in data/*.json.
- * Run automatically before `npm run build` and manually via `npm run validate:data`.
+ * Run automatically before `bun run build` and manually via `bun run validate:data`.
  */
 
 import { readFileSync, readdirSync } from 'fs';

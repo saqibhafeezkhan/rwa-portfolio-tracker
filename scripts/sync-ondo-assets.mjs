@@ -1,10 +1,10 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 /**
  * Fetches https://app.ondo.finance/api/v2/assets then, per asset,
  * GET https://app.ondo.finance/api/v2/assets/{symbol.toLowerCase()}/info
  * to attach supportedNetworks (chainId, address, decimals).
  *
- * Run: node scripts/sync-ondo-assets.mjs
+ * Run: bun scripts/sync-ondo-assets.mjs
  */
 
 import { writeFileSync, readFileSync, existsSync } from 'fs';

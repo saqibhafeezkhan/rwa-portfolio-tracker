@@ -1,11 +1,11 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 /**
  * Normalizes hourly price history:
  * - ensures every asset has `hourlyPriceHistory: []`
  * - drops snapshots older than the 25h rolling window (e.g. seeded data)
  * - clears `priceChangePct24h` when fewer than 2 fresh snapshots remain
  *
- * Run: npm run migrate:hourly
+ * Run: bun run migrate:hourly
  */
 
 import { readFileSync, readdirSync, writeFileSync } from 'fs';

@@ -1,5 +1,5 @@
 {
-  "lastUpdatedAt": "2026-11-25T19:42:35.064Z",
+  "lastUpdatedAt": "2026-12-15T17:26:16.244Z",
   "networksSyncedAt": "2026-05-11T00:00:00.000Z",
   "assets": [
     {
@@ -8,7 +8,7 @@
       "iconSrc": "https://assets.coingecko.com/coins/images/9519/standard/paxgold.png",
       "assetName": "Paxos Gold",
       "assetClass": "commodities",
-      "price": "3536.281123",
+      "price": "3685.571657",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -32,8 +32,8 @@
           "price": "3541.794366"
         }
       ],
-      "lastUniswapQuoteAt": "2026-11-25T19:42:35.064Z",
-      "lastQuoteChangePct": "-0.15566242503870634"
+      "lastUniswapQuoteAt": "2026-12-15T17:26:16.244Z",
+      "lastQuoteChangePct": "4.221681727422997"
     },
     {
       "symbol": "XAUt",
@@ -41,7 +41,7 @@
       "iconSrc": "https://assets.coingecko.com/coins/images/10481/standard/logo.png",
       "assetName": "Tether Gold",
       "assetClass": "commodities",
-      "price": "3536.563428",
+      "price": "3686.199387",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -65,9 +65,9 @@
           "price": "3541.831344"
         }
       ],
-      "lastUniswapQuoteAt": "2026-11-25T19:42:35.064Z",
-      "lastQuoteChangePct": "-0.14873424193177057"
+      "lastUniswapQuoteAt": "2026-12-15T17:26:16.244Z",
+      "lastQuoteChangePct": "4.2311119833250785"
     }
   ],
-  "uniswapPricesUpdatedAt": "2026-11-25T19:42:35.064Z"
+  "uniswapPricesUpdatedAt": "2026-12-15T17:26:16.244Z"
 }

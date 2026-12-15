@@ -9,7 +9,7 @@
       "assetName": "Franklin Responsibly Sourced Gold ETF xStock",
       "assetClass": "equities",
       "price": "60.69",
-      "priceChangePct24h": "-0.337730870712401055",
+      "priceChangePct24h": "1.215089199614519545",
       "marketCap": null,
       "supportedNetworks": [
         {
@@ -55,15 +55,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "60.69"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "60.69"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "60.69"
         }
       ]
@@ -74,7 +66,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/MOOx.png",
       "assetName": "VanEck Agribusiness ETF xStock",
       "assetClass": "equities",
-      "price": "79.855",
+      "price": "77.515",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -111,16 +103,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "79.925"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "79.88"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "79.875"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "77.515"
         }
       ]
     },
@@ -130,7 +114,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/XOPx.png",
       "assetName": "SPDR S&P Oil & Gas Exploration & Production ETF xStock",
       "assetClass": "equities",
-      "price": "168.52",
+      "price": "152.875",
       "priceChangePct24h": null,
       "marketCap": "4079452090",
       "supportedNetworks": [
@@ -167,16 +151,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "168.3995"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "168.395"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "168.475"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "152.875"
         }
       ]
     },
@@ -186,7 +162,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/VGKx.png",
       "assetName": "Vanguard FTSE Europe ETF xStock",
       "assetClass": "equities",
-      "price": "84.9865",
+      "price": "82.895",
       "priceChangePct24h": null,
       "marketCap": "21799707871",
       "supportedNetworks": [
@@ -223,16 +199,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "84.948"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "84.9885"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "84.989"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "82.895"
         }
       ]
     },
@@ -242,8 +210,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/ITAx.png",
       "assetName": "iShares U.S. Aerospace & Defense ETF xStock",
       "assetClass": "equities",
-      "price": "68.8",
-      "priceChangePct24h": "0.591975443981582986",
+      "price": "71.795",
+      "priceChangePct24h": "-1.204326256055699494",
       "marketCap": "503495983",
       "supportedNetworks": [
         {
@@ -274,16 +242,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "68.78"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "68.817"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "68.835"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "71.795"
         }
       ]
     },
@@ -293,7 +253,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/VXUSx.png",
       "assetName": "Vanguard Total International Stock ETF xStock",
       "assetClass": "equities",
-      "price": "78.005",
+      "price": "76.905",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -330,16 +290,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "77.95"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "78.015"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "78.019"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "76.905"
         }
       ]
     },
@@ -349,8 +301,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SGOVx.png",
       "assetName": "iShares 0-3 Month Treasury Bond ETF xStock",
       "assetClass": "equities",
-      "price": "100.675",
-      "priceChangePct24h": "0.020247253941347043",
+      "price": "100.565",
+      "priceChangePct24h": "0.008337673717036262",
       "marketCap": null,
       "supportedNetworks": [
         {
@@ -386,16 +338,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "100.675"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "100.675"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "100.675"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "100.565"
         }
       ]
     },
@@ -405,7 +349,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/VUGx.png",
       "assetName": "Vanguard Growth ETF xStock",
       "assetClass": "equities",
-      "price": "79.135",
+      "price": "77.005",
       "priceChangePct24h": null,
       "marketCap": "21962139013",
       "supportedNetworks": [
@@ -442,16 +386,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "79.076"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "79.155"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "79.149"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "77.005"
         }
       ]
     },
@@ -461,7 +397,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SMHx.png",
       "assetName": "VanEck Semiconductor ETF xStock",
       "assetClass": "equities",
-      "price": "420.48",
+      "price": "416.1885",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -498,16 +434,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "420.359"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "420.735"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "420.67"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "416.1885"
         }
       ]
     },
@@ -517,8 +445,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/URAx.png",
       "assetName": "Global X Uranium ETF xStock",
       "assetClass": "equities",
-      "price": "27.64",
-      "priceChangePct24h": "-0.083107497741644083",
+      "price": "28.7955",
+      "priceChangePct24h": "0.049595027794444766",
       "marketCap": null,
       "supportedNetworks": [
         {
@@ -554,16 +482,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "27.625"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "27.647"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "27.645"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "28.7955"
         }
       ]
     },
@@ -573,7 +493,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/XLEx.png",
       "assetName": "Energy Select Sector SPDR Fund xStock",
       "assetClass": "equities",
-      "price": "61.145",
+      "price": "57.188",
       "priceChangePct24h": null,
       "marketCap": "9659728072",
       "supportedNetworks": [
@@ -610,16 +530,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "61.085"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "61.097"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "61.125"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "57.188"
         }
       ]
     },
@@ -629,8 +541,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/VCXx.png",
       "assetName": "Fundrise Innovation Fund, LLC xStock",
       "assetClass": "equities",
-      "price": "16.73",
-      "priceChangePct24h": "0.977726035681886907",
+      "price": "14.61",
+      "priceChangePct24h": "0.43357860185537385",
       "marketCap": null,
       "supportedNetworks": [
         {
@@ -666,16 +578,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "16.715"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "16.715"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "16.725"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "14.61"
         }
       ]
     },
@@ -685,8 +589,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SNDKx.png",
       "assetName": "Sandisk Corporation xStock",
       "assetClass": "equities",
-      "price": "73.159",
-      "priceChangePct24h": "-5.168718858187478719",
+      "price": "84.0705",
+      "priceChangePct24h": "-4.252620692877821735",
       "marketCap": "231366552513.72",
       "supportedNetworks": [
         {
@@ -722,16 +626,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "73.1535"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "73.22"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "73.2095"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "84.0705"
         }
       ]
     },
@@ -741,8 +637,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/LITEx.png",
       "assetName": "Lumentum Holdings Inc. xStock",
       "assetClass": "equities",
-      "price": "478.298",
-      "priceChangePct24h": "-1.916844152236318178",
+      "price": "596.3865",
+      "priceChangePct24h": "0.564509324107670239",
       "marketCap": "70315640000",
       "supportedNetworks": [
         {
@@ -778,16 +674,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "475.94"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "477.17"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "477.715"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "596.3865"
         }
       ]
     },
@@ -797,8 +685,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SMRx.png",
       "assetName": "NuScale Power Corporation xStock",
       "assetClass": "equities",
-      "price": "3.315",
-      "priceChangePct24h": "-1.803703826844432623",
+      "price": "2.635",
+      "priceChangePct24h": "-2.193996281223818134",
       "marketCap": "4343627601.75",
       "supportedNetworks": [
         {
@@ -834,16 +722,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "3.305"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "3.305"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "3.305"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "2.635"
         }
       ]
     },
@@ -853,8 +733,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/APLDx.png",
       "assetName": "Applied Digital Corporation xStock",
       "assetClass": "equities",
-      "price": "12.455",
-      "priceChangePct24h": "1.280524286609534876",
+      "price": "10.4775",
+      "priceChangePct24h": "2.478748274724872055",
       "marketCap": "11787993483.75",
       "supportedNetworks": [
         {
@@ -890,16 +770,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "12.3795"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "12.4295"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "12.435"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "10.4775"
         }
       ]
     },
@@ -909,8 +781,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/PWRx.png",
       "assetName": "Quanta Services, Inc. xStock",
       "assetClass": "equities",
-      "price": "572.65",
-      "priceChangePct24h": "-2.887223653872236539",
+      "price": "587.145",
+      "priceChangePct24h": "1.257754996979701545",
       "marketCap": "111794811005",
       "supportedNetworks": [
         {
@@ -946,16 +818,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "571.53"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "572.22"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "572.8"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "587.145"
         }
       ]
     },
@@ -965,8 +829,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/TERx.png",
       "assetName": "Teradyne, Inc. xStock",
       "assetClass": "equities",
-      "price": "212.385",
-      "priceChangePct24h": "-1.357613330271388346",
+      "price": "224.085",
+      "priceChangePct24h": "1.06010533592803788",
       "marketCap": "56319173622.74",
       "supportedNetworks": [
         {
@@ -1002,16 +866,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "212.395"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "212.31"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "212.245"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "224.085"
         }
       ]
     },
@@ -1021,8 +877,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/ETNx.png",
       "assetName": "Eaton Corporation plc xStock",
       "assetClass": "equities",
-      "price": "317.76",
-      "priceChangePct24h": "-0.796850098434423924",
+      "price": "310.035",
+      "priceChangePct24h": "-3.370396096709313827",
       "marketCap": "155906333000",
       "supportedNetworks": [
         {
@@ -1058,16 +914,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "317.12"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "317.395"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "317.505"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "310.035"
         }
       ]
     },
@@ -1077,8 +925,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/KLACx.png",
       "assetName": "KLA Corporation xStock",
       "assetClass": "equities",
-      "price": "133.587",
-      "priceChangePct24h": "-0.670400999602465985",
+      "price": "134.95",
+      "priceChangePct24h": "-1.628923433468897825",
       "marketCap": "244167655977.99002",
       "supportedNetworks": [
         {
@@ -1114,16 +962,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "133.592"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "133.75"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "133.64"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "134.95"
         }
       ]
     },
@@ -1133,8 +973,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/GEVx.png",
       "assetName": "GE Vernova Inc. xStock",
       "assetClass": "equities",
-      "price": "717.905",
-      "priceChangePct24h": "0.131921517167247168",
+      "price": "719.405",
+      "priceChangePct24h": "1.685887713669652812",
       "marketCap": "279509102799.25",
       "supportedNetworks": [
         {
@@ -1170,16 +1010,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "716.83"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "717.21"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "718.265"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "719.405"
         }
       ]
     },
@@ -1189,8 +1021,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/CEGx.png",
       "assetName": "Constellation Energy Corporation xStock",
       "assetClass": "equities",
-      "price": "237.61",
-      "priceChangePct24h": "-2.933802223857411495",
+      "price": "246.59",
+      "priceChangePct24h": "4.024297646165540065",
       "marketCap": "110003531259.36",
       "supportedNetworks": [
         {
@@ -1226,16 +1058,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "237.06"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "237.325"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "237.445"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "246.59"
         }
       ]
     },
@@ -1245,8 +1069,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SMCIx.png",
       "assetName": "Super Micro Computer, Inc. xStock",
       "assetClass": "equities",
-      "price": "23.1615",
-      "priceChangePct24h": "1.528359243402582819",
+      "price": "21.165",
+      "priceChangePct24h": "-0.959996964925214446",
       "marketCap": "21239046642.239998",
       "supportedNetworks": [
         {
@@ -1282,16 +1106,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "23.1255"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "23.143"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "23.155"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "21.165"
         }
       ]
     },
@@ -1301,8 +1117,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/DELLx.png",
       "assetName": "Dell Technologies Inc. xStock",
       "assetClass": "equities",
-      "price": "293.57",
-      "priceChangePct24h": "-1.038220001350530083",
+      "price": "300.155",
+      "priceChangePct24h": "-0.907477568944025974",
       "marketCap": "169348154011.19998",
       "supportedNetworks": [
         {
@@ -1338,16 +1154,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "294.24"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "293.27"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "293.48"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "300.155"
         }
       ]
     },
@@ -1357,8 +1165,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/VRTx.png",
       "assetName": "Vertiv Holdings Co xStock",
       "assetClass": "equities",
-      "price": "175.215",
-      "priceChangePct24h": "0.873153137593552101",
+      "price": "171.08",
+      "priceChangePct24h": "-0.849767981438517838",
       "marketCap": "130585474175.52",
       "supportedNetworks": [
         {
@@ -1394,16 +1202,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "174.885"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "174.985"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "175.145"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "171.08"
         }
       ]
     },
@@ -1413,8 +1213,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/AMATx.png",
       "assetName": "Applied Materials, Inc. xStock",
       "assetClass": "equities",
-      "price": "306.97",
-      "priceChangePct24h": "-5.677754071436246143",
+      "price": "293.65",
+      "priceChangePct24h": "-1.219156460296104328",
       "marketCap": "345569480486.48",
       "supportedNetworks": [
         {
@@ -1450,16 +1250,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "306.82"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "307.335"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "307.295"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "293.65"
         }
       ]
     },
@@ -1469,8 +1261,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/LRCXx.png",
       "assetName": "Lam Research Corporation xStock",
       "assetClass": "equities",
-      "price": "183.642",
-      "priceChangePct24h": "-6.55964164732530561",
+      "price": "173.88",
+      "priceChangePct24h": "-1.28638364333380615",
       "marketCap": "367730402550",
       "supportedNetworks": [
         {
@@ -1506,16 +1298,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "183.895"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "184.189"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "184.12"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "173.88"
         }
       ]
     },
@@ -1525,8 +1309,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/ANETx.png",
       "assetName": "Arista Networks, Inc. xStock",
       "assetClass": "equities",
-      "price": "163.775",
-      "priceChangePct24h": "-2.51463912864644253",
+      "price": "193.023",
+      "priceChangePct24h": "0.528618301130149471",
       "marketCap": "178512451225.26",
       "supportedNetworks": [
         {
@@ -1562,16 +1346,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "163.33"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "163.5965"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "163.805"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "193.023"
         }
       ]
     },
@@ -1581,8 +1357,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/USARx.png",
       "assetName": "USA Rare Earth Inc. xStock",
       "assetClass": "equities",
-      "price": "6.605",
-      "priceChangePct24h": "-1.54911283233102759",
+      "price": "4.935",
+      "priceChangePct24h": "-8.040552240452139477",
       "marketCap": "5876891991.68",
       "supportedNetworks": [
         {
@@ -1618,16 +1394,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "6.586"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "6.5875"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "6.605"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "4.935"
         }
       ]
     },
@@ -1637,8 +1405,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/UUUUx.png",
       "assetName": "Energy Fuels Inc. xStock",
       "assetClass": "equities",
-      "price": "5.225",
-      "priceChangePct24h": "1.99054197317136407",
+      "price": "5.325",
+      "priceChangePct24h": "-0.909685347528942758",
       "marketCap": null,
       "supportedNetworks": [
         {
@@ -1674,16 +1442,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "5.215"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "5.215"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "5.215"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "5.325"
         }
       ]
     },
@@ -1693,8 +1453,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/PPLTx.png",
       "assetName": "abrdn Physical Platinum Shares xStock",
       "assetClass": "equities",
-      "price": "11.515",
-      "priceChangePct24h": "-0.368840174391961023",
+      "price": "11.835",
+      "priceChangePct24h": "2.612747647761766868",
       "marketCap": null,
       "supportedNetworks": [
         {
@@ -1735,16 +1495,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "11.495"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "11.515"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "11.525"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "11.835"
         }
       ]
     },
@@ -1754,8 +1506,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/PALLx.png",
       "assetName": "abrdn Physical Palladium Shares xStock",
       "assetClass": "equities",
-      "price": "15.615",
-      "priceChangePct24h": "0.752799703784351084",
+      "price": "16.297",
+      "priceChangePct24h": "1.680091680729981669",
       "marketCap": null,
       "supportedNetworks": [
         {
@@ -1796,16 +1548,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "15.615"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "15.6235"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "15.615"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "16.297"
         }
       ]
     },
@@ -1815,8 +1559,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/COPXx.png",
       "assetName": "Global X Copper Miners xStock",
       "assetClass": "equities",
-      "price": "58.48",
-      "priceChangePct24h": "1.483859770912877473",
+      "price": "58.78",
+      "priceChangePct24h": "0.278454300373125608",
       "marketCap": null,
       "supportedNetworks": [
         {
@@ -1857,16 +1601,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "58.424"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "58.51"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "58.52"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "58.78"
         }
       ]
     },
@@ -1876,7 +1612,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SLMTx.png",
       "assetName": "Brera xStock",
       "assetClass": "equities",
-      "price": "2.995",
+      "price": "2.17",
       "priceChangePct24h": null,
       "marketCap": "52919827.933",
       "supportedNetworks": [
@@ -1918,16 +1654,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "2.995"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "2.995"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "2.995"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "2.17"
         }
       ]
     },
@@ -1937,7 +1665,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/KRAQx.png",
       "assetName": "KRAQ xStock",
       "assetClass": "equities",
-      "price": "10.03",
+      "price": "10.12",
       "priceChangePct24h": null,
       "marketCap": "426506250",
       "supportedNetworks": [
@@ -1979,16 +1707,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "10.03"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "10.03"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "10.03"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "10.12"
         }
       ]
     },
@@ -1998,8 +1718,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/BTGOx.png",
       "assetName": "Bitgo xStock",
       "assetClass": "equities",
-      "price": "4.01",
-      "priceChangePct24h": "2.918249969314015458",
+      "price": "3.085",
+      "priceChangePct24h": "1.562258592471358429",
       "marketCap": "1451419750.05",
       "supportedNetworks": [
         {
@@ -2040,16 +1760,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "4"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "4.02"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "4.02"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "3.085"
         }
       ]
     },
@@ -2059,8 +1771,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SLVx.png",
       "assetName": "iShares Silver Trust xStock",
       "assetClass": "equities",
-      "price": "36.8301",
-      "priceChangePct24h": "-7.382306163939591",
+      "price": "38.775",
+      "priceChangePct24h": "0.9289440470296411",
       "marketCap": "29269709856",
       "supportedNetworks": [
         {
@@ -2101,16 +1813,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "36.7707"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "36.84"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "36.78"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "38.775"
         }
       ]
     },
@@ -2120,7 +1824,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/STRKx.png",
       "assetName": "Strategy PP Fixed xStock",
       "assetClass": "equities",
-      "price": "59.41",
+      "price": "55.07",
       "priceChangePct24h": null,
       "marketCap": "66516823959",
       "supportedNetworks": [
@@ -2172,16 +1876,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "59.41"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "59.41"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "59.41"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "55.07"
         }
       ]
     },
@@ -2191,8 +1887,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/STRCx.png",
       "assetName": "Strategy PP Variable xStock",
       "assetClass": "equities",
-      "price": "98.18",
-      "priceChangePct24h": "0.17867668504921405",
+      "price": "91.18",
+      "priceChangePct24h": "-1.9175592620874538",
       "marketCap": "66516823959",
       "supportedNetworks": [
         {
@@ -2243,16 +1939,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "98.09"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "98.1"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "98.18"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "91.18"
         }
       ]
     },
@@ -2262,7 +1950,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/VTx.png",
       "assetName": "Vanguard Total World xStock",
       "assetClass": "equities",
-      "price": "147.465",
+      "price": "143.92",
       "priceChangePct24h": null,
       "marketCap": "153319610147",
       "supportedNetworks": [
@@ -2314,16 +2002,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "147.405"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "147.69"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "147.55"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "143.92"
         }
       ]
     },
@@ -2333,7 +2013,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SCHFx.png",
       "assetName": "Schwab International Equity xStock",
       "assetClass": "equities",
-      "price": "25.53",
+      "price": "24.6344",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -2385,16 +2065,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "25.52"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "25.549"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "25.53"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "24.6344"
         }
       ]
     },
@@ -2404,8 +2076,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/IEMGx.png",
       "assetName": "Core MSCI Emerging Markets xStock",
       "assetClass": "equities",
-      "price": "68.665",
-      "priceChangePct24h": "-0.509607335262231849",
+      "price": "67.22",
+      "priceChangePct24h": "-1.760726116416542299",
       "marketCap": "503495983",
       "supportedNetworks": [
         {
@@ -2456,16 +2128,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "68.625"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "68.7101"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "68.65"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "67.22"
         }
       ]
     },
@@ -2475,7 +2139,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/IJRx.png",
       "assetName": "S&P Small Cap xStock",
       "assetClass": "equities",
-      "price": "136.6",
+      "price": "129.42",
       "priceChangePct24h": null,
       "marketCap": "78396017123",
       "supportedNetworks": [
@@ -2527,16 +2191,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "136.56"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "136.68"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "136.58"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "129.42"
         }
       ]
     },
@@ -2546,8 +2202,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/IWMx.png",
       "assetName": "Russell 2000 xStock",
       "assetClass": "equities",
-      "price": "269.22",
-      "priceChangePct24h": "0.654736181954469083",
+      "price": "258.4",
+      "priceChangePct24h": "-0.913598008154555145",
       "marketCap": "79823356771",
       "supportedNetworks": [
         {
@@ -2598,16 +2254,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "269.09"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "269.41"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "269.19"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "258.4"
         }
       ]
     },
@@ -2617,8 +2265,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/TMUSx.png",
       "assetName": "T-Mobile xStock",
       "assetClass": "equities",
-      "price": "167.57",
-      "priceChangePct24h": "0.001212119467236768",
+      "price": "157.26",
+      "priceChangePct24h": "-1.071715722596195628",
       "marketCap": "209547299352.71",
       "supportedNetworks": [
         {
@@ -2664,16 +2312,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "167.42"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "167.62"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "167.62"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "157.26"
         }
       ]
     },
@@ -2683,7 +2323,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/BTBTx.png",
       "assetName": "Bit Digital xStock",
       "assetClass": "equities",
-      "price": "0.4872",
+      "price": "0.4579",
       "priceChangePct24h": null,
       "marketCap": "587838994.2",
       "supportedNetworks": [
@@ -2735,16 +2375,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "0.4865"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "0.4915"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "0.4922"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "0.4579"
         }
       ]
     },
@@ -2754,8 +2386,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/HUTx.png",
       "assetName": "Hut 8 xStock",
       "assetClass": "equities",
-      "price": "49.63",
-      "priceChangePct24h": "2.322713257965056526",
+      "price": "55.065",
+      "priceChangePct24h": "2.021365442459801701",
       "marketCap": "11086016267.519999",
       "supportedNetworks": [
         {
@@ -2801,16 +2433,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "49.66"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "49.89"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "49.95"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "55.065"
         }
       ]
     },
@@ -2820,8 +2444,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/CORZx.png",
       "assetName": "Core Scientific xStock",
       "assetClass": "equities",
-      "price": "11.06",
-      "priceChangePct24h": "1.265032520688973966",
+      "price": "10.16",
+      "priceChangePct24h": "-2.575422470909464109",
       "marketCap": "7285930892.64",
       "supportedNetworks": [
         {
@@ -2867,16 +2491,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "11.05"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "11.13"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "11.075"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "10.16"
         }
       ]
     },
@@ -2886,8 +2502,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/PLx.png",
       "assetName": "Planet Labs xStock",
       "assetClass": "equities",
-      "price": "10.81",
-      "priceChangePct24h": "-0.478365254933018405",
+      "price": "12.03",
+      "priceChangePct24h": "4.72889822014577315",
       "marketCap": "13913590371.84",
       "supportedNetworks": [
         {
@@ -2933,16 +2549,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "10.805"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "10.85"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "10.815"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "12.03"
         }
       ]
     },
@@ -2952,7 +2560,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SPCEx.png",
       "assetName": "Virgin Galactic xStock",
       "assetClass": "equities",
-      "price": "1.105",
+      "price": "1.075",
       "priceChangePct24h": null,
       "marketCap": "277583633.88",
       "supportedNetworks": [
@@ -2999,16 +2607,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "1.105"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "1.11"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "1.11"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "1.075"
         }
       ]
     },
@@ -3018,7 +2618,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/WBDx.png",
       "assetName": "Warner Bros. Discovery xStock",
       "assetClass": "equities",
-      "price": "1175.0556265504674",
+      "price": "191.9661987093154",
       "priceChangePct24h": null,
       "marketCap": "67968475991.22",
       "supportedNetworks": [
@@ -3065,16 +2665,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "1175.0556265504674"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "1175.0556265504674"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "1175.0556265504674"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "191.9661987093154"
         }
       ]
     },
@@ -3084,8 +2676,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/MUx.png",
       "assetName": "Micron Technology xStock",
       "assetClass": "equities",
-      "price": "595.06",
-      "priceChangePct24h": "-7.195491590780076",
+      "price": "767.5",
+      "priceChangePct24h": "-1.8140402350977816",
       "marketCap": "842203066627.3099",
       "supportedNetworks": [
         {
@@ -3131,16 +2723,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "594.5"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "594.95"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "593.49"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "767.5"
         }
       ]
     },
@@ -3150,7 +2734,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/RBLXx.png",
       "assetName": "Roblox xStock",
       "assetClass": "equities",
-      "price": "54.52",
+      "price": "71.495",
       "priceChangePct24h": null,
       "marketCap": "30006669202.949997",
       "supportedNetworks": [
@@ -3197,16 +2781,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "54.42"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "54.41"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "54.46"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "71.495"
         }
       ]
     },
@@ -3216,8 +2792,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/PANWx.png",
       "assetName": "Palo Alto Networks xStock",
       "assetClass": "equities",
-      "price": "354.01",
-      "priceChangePct24h": "-89.27734876448716",
+      "price": "444.84",
+      "priceChangePct24h": "2.64367912331661206",
       "marketCap": "168590680000",
       "supportedNetworks": [
         {
@@ -3263,16 +2839,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "353.08"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "354.29"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "354.46"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "444.84"
         }
       ]
     },
@@ -3282,8 +2850,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/ASMLx.png",
       "assetName": "ASML xStock",
       "assetClass": "equities",
-      "price": "1301.58",
-      "priceChangePct24h": "-2.787616258294242227",
+      "price": "1292.58",
+      "priceChangePct24h": "-0.11004797646382118",
       "marketCap": "613592631033.3",
       "supportedNetworks": [
         {
@@ -3329,16 +2897,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "1299.61"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "1302.07"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "1301.065"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "1292.58"
         }
       ]
     },
@@ -3348,8 +2908,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/AMDx.png",
       "assetName": "AMD xStock",
       "assetClass": "equities",
-      "price": "405.245",
-      "priceChangePct24h": "-2.0208300993520134",
+      "price": "416.06",
+      "priceChangePct24h": "0.7626855594047103",
       "marketCap": "742233104866.41",
       "supportedNetworks": [
         {
@@ -3400,16 +2960,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "403.89"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "405.36"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "404.92"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "416.06"
         }
       ]
     },
@@ -3419,8 +2971,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/TSMx.png",
       "assetName": "TSMC xStock",
       "assetClass": "equities",
-      "price": "341.03",
-      "priceChangePct24h": "-2.8213200868812",
+      "price": "320.81",
+      "priceChangePct24h": "-0.5534219166147258",
       "marketCap": "2135137152000",
       "supportedNetworks": [
         {
@@ -3466,16 +3018,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "340.61"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "341.21"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "340.83"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "320.81"
         }
       ]
     },
@@ -3485,8 +3029,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/ASTSx.png",
       "assetName": "AST SpaceMobile xStock",
       "assetClass": "equities",
-      "price": "26.48",
-      "priceChangePct24h": "10.650763758108390877",
+      "price": "22.79",
+      "priceChangePct24h": "-0.663605338000437541",
       "marketCap": "22415839061.75",
       "supportedNetworks": [
         {
@@ -3532,16 +3076,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "26.4"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "26.57"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "26.47"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "22.79"
         }
       ]
     },
@@ -3551,8 +3087,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/PYPLx.png",
       "assetName": "PayPal xStock",
       "assetClass": "equities",
-      "price": "57.625",
-      "priceChangePct24h": "2.766203436855755375",
+      "price": "53.67",
+      "priceChangePct24h": "-1.895022175581900153",
       "marketCap": "40021126217.409996",
       "supportedNetworks": [
         {
@@ -3598,16 +3134,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "57.6"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "57.74"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "57.67"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "53.67"
         }
       ]
     },
@@ -3617,7 +3145,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/CLSKx.png",
       "assetName": "CleanSpark xStock",
       "assetClass": "equities",
-      "price": "5.145",
+      "price": "4.29",
       "priceChangePct24h": null,
       "marketCap": "3631691364.6",
       "supportedNetworks": [
@@ -3664,16 +3192,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "5.125"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "5.175"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "5.135"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "4.29"
         }
       ]
     },
@@ -3683,8 +3203,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SBETx.png",
       "assetName": "SharpLink Gaming xStock",
       "assetClass": "equities",
-      "price": "4.67",
-      "priceChangePct24h": "0.846662580053623772",
+      "price": "3.895",
+      "priceChangePct24h": "-4.627480142295652473",
       "marketCap": "1466882475.1200001",
       "supportedNetworks": [
         {
@@ -3730,16 +3250,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "4.66"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "4.68"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "4.67"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "3.895"
         }
       ]
     },
@@ -3749,8 +3261,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/UBERx.png",
       "assetName": "Uber xStock",
       "assetClass": "equities",
-      "price": "66.835",
-      "priceChangePct24h": "-1.7251253645887303",
+      "price": "58.465",
+      "priceChangePct24h": "-7.958520644553421",
       "marketCap": "153585945530.85",
       "supportedNetworks": [
         {
@@ -3796,16 +3308,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "66.76"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "66.8702"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "66.805"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "58.465"
         }
       ]
     },
@@ -3815,8 +3319,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/ADBEx.png",
       "assetName": "Adobe xStock",
       "assetClass": "equities",
-      "price": "234.87",
-      "priceChangePct24h": "0.67962835512732278",
+      "price": "200.21",
+      "priceChangePct24h": "-3.523791139851365698",
       "marketCap": "102278768000",
       "supportedNetworks": [
         {
@@ -3862,16 +3366,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "234.76"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "235.03"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "234.69"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "200.21"
         }
       ]
     },
@@ -3881,8 +3377,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/WULFx.png",
       "assetName": "TeraWulf xStock",
       "assetClass": "equities",
-      "price": "10.195",
-      "priceChangePct24h": "1.891655506081374032",
+      "price": "9.105",
+      "priceChangePct24h": "8.231179899870210908",
       "marketCap": "11522729281.84",
       "supportedNetworks": [
         {
@@ -3928,16 +3424,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "10.14"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "10.225"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "10.205"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "9.105"
         }
       ]
     },
@@ -3947,8 +3435,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/RIOTx.png",
       "assetName": "Riot Platforms xStock",
       "assetClass": "equities",
-      "price": "16.895",
-      "priceChangePct24h": "3.146386760649708857",
+      "price": "16.085",
+      "priceChangePct24h": "0.895155029052294129",
       "marketCap": "9105881618.4",
       "supportedNetworks": [
         {
@@ -3994,16 +3482,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "16.895"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "16.975"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "16.87"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "16.085"
         }
       ]
     },
@@ -4013,8 +3493,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/MARAx.png",
       "assetName": "MARA xStock",
       "assetClass": "equities",
-      "price": "5.54",
-      "priceChangePct24h": "1.526055873353780403",
+      "price": "4.245",
+      "priceChangePct24h": "-0.12991228197667953",
       "marketCap": "4932692596.16",
       "supportedNetworks": [
         {
@@ -4060,16 +3540,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "5.525"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "5.57"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "5.55"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "4.245"
         }
       ]
     },
@@ -4079,8 +3551,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/OKLOx.png",
       "assetName": "Oklo xStock",
       "assetClass": "equities",
-      "price": "19.395",
-      "priceChangePct24h": "0.356478611283323001",
+      "price": "18.31",
+      "priceChangePct24h": "0.0024963318251119125",
       "marketCap": "12610927453.380001",
       "supportedNetworks": [
         {
@@ -4126,16 +3598,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "19.32"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "19.46"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "19.37"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "18.31"
         }
       ]
     },
@@ -4145,8 +3609,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/GLXYx.png",
       "assetName": "Galaxy Digital xStock",
       "assetClass": "equities",
-      "price": "11.695",
-      "priceChangePct24h": "0.207597367725028707",
+      "price": "8.745",
+      "priceChangePct24h": "0.688909132316101116",
       "marketCap": "5799649442.16",
       "supportedNetworks": [
         {
@@ -4192,16 +3656,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "11.62"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "11.75"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "11.68"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "8.745"
         }
       ]
     },
@@ -4211,7 +3667,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/TONXx.png",
       "assetName": "TON xStock",
       "assetClass": "equities",
-      "price": "2.37",
+      "price": "1.9",
       "priceChangePct24h": null,
       "marketCap": "205771445.88",
       "supportedNetworks": [
@@ -4263,16 +3719,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "2.41"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "2.37"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "2.37"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "1.9"
         }
       ]
     },
@@ -4282,8 +3730,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/BMNRx.png",
       "assetName": "Bitmine xStock",
       "assetClass": "equities",
-      "price": "13.5107",
-      "priceChangePct24h": "-1.1362644459549975",
+      "price": "11.005",
+      "priceChangePct24h": "-4.262141982837651",
       "marketCap": "12627518077.230001",
       "supportedNetworks": [
         {
@@ -4334,16 +3782,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "13.465"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "13.535"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "13.495"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "11.005"
         }
       ]
     },
@@ -4353,8 +3793,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/MSTRx.png",
       "assetName": "MicroStrategy xStock",
       "assetClass": "equities",
-      "price": "80.68",
-      "priceChangePct24h": "2.702545261583972",
+      "price": "57.39",
+      "priceChangePct24h": "-4.649599845024141",
       "marketCap": "65740516308.48",
       "supportedNetworks": [
         {
@@ -4405,16 +3845,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "80.39"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "80.79"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "80.78"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "57.39"
         }
       ]
     },
@@ -4424,7 +3856,7 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/TBLLx.png",
       "assetName": "TBLL xStock",
       "assetClass": "equities",
-      "price": "105.5482",
+      "price": "105.755",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -4476,16 +3908,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "105.55"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "105.55"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "105.56"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "105.755"
         }
       ]
     },
@@ -4495,8 +3919,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/OPENx.png",
       "assetName": "OPEN xStock",
       "assetClass": "equities",
-      "price": "1.295",
-      "priceChangePct24h": "6.769035277947959921",
+      "price": "0.8877",
+      "priceChangePct24h": "-3.7034887033435781",
       "marketCap": "4833330526.32",
       "supportedNetworks": [
         {
@@ -4547,16 +3971,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "1.295"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "1.3"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "1.305"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "0.8877"
         }
       ]
     },
@@ -4566,8 +3982,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/DFDVx.png",
       "assetName": "DFDV xStock",
       "assetClass": "equities",
-      "price": "2.16",
-      "priceChangePct24h": "0.9121633480010058",
+      "price": "1.84",
+      "priceChangePct24h": "-3.2170655903249754",
       "marketCap": "131558377.24",
       "supportedNetworks": [
         {
@@ -4618,16 +4034,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "2.16"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "2.16"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "2.16"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "1.84"
         }
       ]
     },
@@ -4637,8 +4045,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/CRCLx.png",
       "assetName": "Circle xStock",
       "assetClass": "equities",
-      "price": "48.14",
-      "priceChangePct24h": "1.3232404892968281",
+      "price": "40.5",
+      "priceChangePct24h": "-6.786282343114484",
       "marketCap": "28100408441.4",
       "supportedNetworks": [
         {
@@ -4689,16 +4097,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "48.01"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "48.24"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "48.07"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "40.5"
         }
       ]
     },
@@ -4708,8 +4108,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/AMBRx.png",
       "assetName": "Amber xStock",
       "assetClass": "equities",
-      "price": "0.6449",
-      "priceChangePct24h": "-17.959122817579985",
+      "price": "0.6276",
+      "priceChangePct24h": null,
       "marketCap": "199544630.25",
       "supportedNetworks": [
         {
@@ -4760,16 +4160,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "0.6449"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "0.6449"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "0.6449"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "0.6276"
         }
       ]
     },
@@ -4779,8 +4171,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/TQQQx.png",
       "assetName": "TQQQ xStock",
       "assetClass": "equities",
-      "price": "45.13",
-      "priceChangePct24h": "-1.0094362851461327",
+      "price": "44.41",
+      "priceChangePct24h": "-2.4235145137469374",
       "marketCap": null,
       "supportedNetworks": [
         {
@@ -4831,16 +4223,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "45"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "45.25"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "45.075"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "44.41"
         }
       ]
     },
@@ -4850,8 +4234,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/GLDx.png",
       "assetName": "Gold xStock",
       "assetClass": "equities",
-      "price": "325.4501",
-      "priceChangePct24h": "-0.22907855782141404",
+      "price": "339.15",
+      "priceChangePct24h": "1.2003579407767424",
       "marketCap": "156851228027",
       "supportedNetworks": [
         {
@@ -4902,16 +4286,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "325.205"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "325.6154"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "325.17"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "339.15"
         }
       ]
     },
@@ -4921,8 +4297,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/VTIx.png",
       "assetName": "Vanguard xStock",
       "assetClass": "equities",
-      "price": "353.48",
-      "priceChangePct24h": "0.091476546143835229",
+      "price": "343.05",
+      "priceChangePct24h": "-2.1021345902311417",
       "marketCap": "297001216724",
       "supportedNetworks": [
         {
@@ -4973,16 +4349,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "353.3351"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "353.74"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "353.43"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "343.05"
         }
       ]
     },
@@ -4992,8 +4360,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/QQQx.png",
       "assetName": "Nasdaq xStock",
       "assetClass": "equities",
-      "price": "633.13",
-      "priceChangePct24h": "-0.40393315583156125",
+      "price": "633.64",
+      "priceChangePct24h": "-0.7284590300820691",
       "marketCap": "277770797749",
       "supportedNetworks": [
         {
@@ -5044,16 +4412,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "632.94"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "633.89"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "632.94"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "633.64"
         }
       ]
     },
@@ -5063,8 +4423,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/SPYx.png",
       "assetName": "SP500 xStock",
       "assetClass": "equities",
-      "price": "716.92",
-      "priceChangePct24h": "0.16470061774907757",
+      "price": "694.24",
+      "priceChangePct24h": "-1.1108978248676906",
       "marketCap": "665776471450",
       "supportedNetworks": [
         {
@@ -5115,16 +4475,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "716.84"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "717.47"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "716.8"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "694.24"
         }
       ]
     },
@@ -5134,8 +4486,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/COINx.png",
       "assetName": "Coinbase xStock",
       "assetClass": "equities",
-      "price": "103.905",
-      "priceChangePct24h": "0.855025301399087",
+      "price": "89.52",
+      "priceChangePct24h": "-5.819328617211786",
       "marketCap": "52996237866.76",
       "supportedNetworks": [
         {
@@ -5186,16 +4538,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "103.54"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "104.08"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "103.985"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "89.52"
         }
       ]
     },
@@ -5205,8 +4549,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/GMEx.png",
       "assetName": "Gamestop xStock",
       "assetClass": "equities",
-      "price": "26.78",
-      "priceChangePct24h": "-3.5610879263976236",
+      "price": "20.93",
+      "priceChangePct24h": "2.0619227860930853",
       "marketCap": "10886548811.960001",
       "supportedNetworks": [
         {
@@ -5257,16 +4601,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "26.8"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "26.855"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "26.8"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "20.93"
         }
       ]
     },
@@ -5276,8 +4612,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/GSx.png",
       "assetName": "Goldman Sachs xStock",
       "assetClass": "equities",
-      "price": "801.65",
-      "priceChangePct24h": "-24.879605525137773",
+      "price": "771.12",
+      "priceChangePct24h": "-1.191505717305672851",
       "marketCap": "276268549618.08",
       "supportedNetworks": [
         {
@@ -5328,16 +4664,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "802.16"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "803"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "801.125"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "771.12"
         }
       ]
     },
@@ -5347,8 +4675,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/CRWDx.png",
       "assetName": "CrowdStrike xStock",
       "assetClass": "equities",
-      "price": "208.06",
-      "priceChangePct24h": "-1.107677680057047778",
+      "price": "234.105",
+      "priceChangePct24h": "2.247559137671187996",
       "marketCap": "134336739688.17",
       "supportedNetworks": [
         {
@@ -5399,16 +4727,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "207.455"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "207.835"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "208.298"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "234.105"
         }
       ]
     },
@@ -5418,8 +4738,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/HOODx.png",
       "assetName": "Robinhood xStock",
       "assetClass": "equities",
-      "price": "65.8095",
-      "priceChangePct24h": "0.877798221404477154",
+      "price": "64.43",
+      "priceChangePct24h": "-3.472743216909009144",
       "marketCap": "69365904540.71",
       "supportedNetworks": [
         {
@@ -5470,16 +4790,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "65.663"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "65.81"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "65.86"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "64.43"
         }
       ]
     },
@@ -5489,8 +4801,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/MRVLx.png",
       "assetName": "Marvell xStock",
       "assetClass": "equities",
-      "price": "129.597",
-      "priceChangePct24h": "-2.201079774983954393",
+      "price": "152.355",
+      "priceChangePct24h": "1.086631938684104059",
       "marketCap": "148771581221.85",
       "supportedNetworks": [
         {
@@ -5541,16 +4853,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "129.484"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "129.62"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "129.785"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "152.355"
         }
       ]
     },
@@ -5560,8 +4864,8 @@
       "iconSrc": "https://xstocks-metadata.backed.fi/logos/tokens/APPx.png",
       "assetName": "AppLovin xStock",
       "assetClass": "equities",
-      "price": "381.2315",
-      "priceChangePct24h": "-0.890071327818476849",
+      "price": "439.685",
+      "priceChangePct24h": "2.415367139220598458",
       "marketCap": "157404462564.55002",
       "supportedNetworks": [
         {
@@ -5612,16 +4916,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "381.015"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "381.224"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "381.295"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "439.685"
         }
       ]
     },
@@ -5632,7 +4928,7 @@
       "assetName": "Palantir xStock",
       "assetClass": "equities",
       "price": "164.2135",
-      "priceChangePct24h": "1.608413238478193628",
+      "priceChangePct24h": "1.923727857384632743",
       "marketCap": "330349590430.60004",
       "supportedNetworks": [
         {
@@ -5683,16 +4979,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "163.955"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "164.225"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "164.44"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "164.2135"
         }
       ]
     },
@@ -5703,7 +4991,7 @@
       "assetName": "Accenture xStock",
       "assetClass": "equities",
       "price": "242.17",
-      "priceChangePct24h": "3.767418352143309757",
+      "priceChangePct24h": "-3.094064709663598693",
       "marketCap": "110766922732.56",
       "supportedNetworks": [
         {
@@ -5754,16 +5042,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "242.4545"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "242.43"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "242.385"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "242.17"
         }
       ]
     },
@@ -5774,7 +5054,7 @@
       "assetName": "Intel xStock",
       "assetClass": "equities",
       "price": "53.878",
-      "priceChangePct24h": "-2.9128363238840309",
+      "priceChangePct24h": "-0.247505489082309011",
       "marketCap": "627847920000",
       "supportedNetworks": [
         {
@@ -5825,16 +5105,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "53.8735"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "53.9745"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "54.02"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "53.878"
         }
       ]
     },
@@ -5896,16 +5168,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "184.76"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "184.865"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "184.89"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "184.795"
         }
       ]
     },
@@ -5967,16 +5231,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "226.095"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "226.16"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "226.21"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "226.065"
         }
       ]
     },
@@ -6038,16 +5294,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "96.342"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "96.325"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "96.3225"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "96.135"
         }
       ]
     },
@@ -6109,16 +5357,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "25.835"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "25.885"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "25.875"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "25.846"
         }
       ]
     },
@@ -6129,7 +5369,7 @@
       "assetName": "International Business Machines xStock",
       "assetClass": "equities",
       "price": "244.7405",
-      "priceChangePct24h": "4.246388545617249755",
+      "priceChangePct24h": "-2.075095162422856617",
       "marketCap": "215948041932.8",
       "supportedNetworks": [
         {
@@ -6180,16 +5420,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "244.58"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "244.71"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "244.89"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "244.7405"
         }
       ]
     },
@@ -6251,16 +5483,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "228.91"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "228.79"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "229.005"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "228.93"
         }
       ]
     },
@@ -6271,7 +5495,7 @@
       "assetName": "McDonald's xStock",
       "assetClass": "equities",
       "price": "283.975",
-      "priceChangePct24h": "1.240450080487209439",
+      "priceChangePct24h": "-0.846837428123380703",
       "marketCap": "195921990619.25",
       "supportedNetworks": [
         {
@@ -6322,16 +5546,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "284.045"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "284.055"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "283.915"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "283.975"
         }
       ]
     },
@@ -6342,7 +5558,7 @@
       "assetName": "Netflix xStock",
       "assetClass": "equities",
       "price": "59.165",
-      "priceChangePct24h": "0.000214471130488643",
+      "priceChangePct24h": "-1.184526151550098365",
       "marketCap": "368402763214.72",
       "supportedNetworks": [
         {
@@ -6393,16 +5609,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "59.085"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "59.1825"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "59.225"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "59.165"
         }
       ]
     },
@@ -6413,7 +5621,7 @@
       "assetName": "Abbott xStock",
       "assetClass": "equities",
       "price": "108.535",
-      "priceChangePct24h": "2.715591667300672656",
+      "priceChangePct24h": "-2.031996179560654408",
       "marketCap": "146869685145.28",
       "supportedNetworks": [
         {
@@ -6464,16 +5672,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "108.59"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "108.59"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "108.615"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "108.535"
         }
       ]
     },
@@ -6484,7 +5684,7 @@
       "assetName": "Bank of America xStock",
       "assetClass": "equities",
       "price": "48.545",
-      "priceChangePct24h": "0.214153148890655772",
+      "priceChangePct24h": "-0.8395779924284046",
       "marketCap": "364126066302.81",
       "supportedNetworks": [
         {
@@ -6535,16 +5735,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "48.528"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "48.565"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "48.575"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "48.545"
         }
       ]
     },
@@ -6555,7 +5747,7 @@
       "assetName": "Thermo Fisher xStock",
       "assetClass": "equities",
       "price": "686.5",
-      "priceChangePct24h": "-1.595142164805070043",
+      "priceChangePct24h": "-0.968583793550501759",
       "marketCap": "172803981225",
       "supportedNetworks": [
         {
@@ -6606,16 +5798,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "685.97"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "685.97"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "686.85"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "686.5"
         }
       ]
     },
@@ -6677,16 +5861,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "184.44"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "184.44"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "184.46"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "184.36"
         }
       ]
     },
@@ -6697,7 +5873,7 @@
       "assetName": "Salesforce xStock",
       "assetClass": "equities",
       "price": "198.005",
-      "priceChangePct24h": "2.630390371822483255",
+      "priceChangePct24h": "-2.298087942577965528",
       "marketCap": "148738531734.08",
       "supportedNetworks": [
         {
@@ -6748,16 +5924,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "197.95"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "197.95"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "198.19"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "198.005"
         }
       ]
     },
@@ -6768,7 +5936,7 @@
       "assetName": "Linde xStock",
       "assetClass": "equities",
       "price": "526.8095",
-      "priceChangePct24h": "1.741500968715506395",
+      "priceChangePct24h": "-2.442394488874809577",
       "marketCap": "228011199399.6",
       "supportedNetworks": [
         {
@@ -6819,16 +5987,8 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "527.06"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "527.06"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "527.0445"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "526.8095"
         }
       ]
     },
@@ -6839,7 +5999,7 @@
       "assetName": "Oracle xStock",
       "assetClass": "equities",
       "price": "104.53",
-      "priceChangePct24h": "-4.338950386404305013",
+      "priceChangePct24h": "9.512663545792822765",
       "marketCap": "563561213700",
       "supportedNetworks": [
         {
@@ -6890,15 +6050,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "104.485"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "104.485"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "104.53"
         }
       ]
@@ -6910,7 +6062,7 @@
       "assetName": "Novo Nordisk xStock",
       "assetClass": "equities",
       "price": "41.032",
-      "priceChangePct24h": "1.505218817323406546",
+      "priceChangePct24h": "-0.792705338359588028",
       "marketCap": "204221446583.54",
       "supportedNetworks": [
         {
@@ -6961,15 +6113,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "41.0175"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "41.0175"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "41.032"
         }
       ]
@@ -6981,7 +6125,7 @@
       "assetName": "Cisco xStock",
       "assetClass": "equities",
       "price": "94.35",
-      "priceChangePct24h": "0.031120345046785921",
+      "priceChangePct24h": "-1.237738600212085555",
       "marketCap": "381441171065.94",
       "supportedNetworks": [
         {
@@ -7032,15 +6176,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "94.075"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "94.075"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "94.35"
         }
       ]
@@ -7052,7 +6188,7 @@
       "assetName": "Walmart xStock",
       "assetClass": "equities",
       "price": "131.8205",
-      "priceChangePct24h": "-0.044032550855519231",
+      "priceChangePct24h": "-0.825003492284661749",
       "marketCap": "1039656292871.4501",
       "supportedNetworks": [
         {
@@ -7103,15 +6239,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "131.7865"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "131.7865"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "131.8205"
         }
       ]
@@ -7123,7 +6251,7 @@
       "assetName": "Coca-Cola xStock",
       "assetClass": "equities",
       "price": "98.3375",
-      "priceChangePct24h": "0.608290547589338679",
+      "priceChangePct24h": "0.228735041372130492",
       "marketCap": "337400671219.56",
       "supportedNetworks": [
         {
@@ -7174,15 +6302,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "80.88"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "80.88"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "98.3375"
         }
       ]
@@ -7194,7 +6314,7 @@
       "assetName": "PepsiCo xStock",
       "assetClass": "equities",
       "price": "144.355",
-      "priceChangePct24h": "1.290503576939262169",
+      "priceChangePct24h": "-0.153900461700651985",
       "marketCap": "211329716865.30002",
       "supportedNetworks": [
         {
@@ -7245,15 +6365,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "149.09"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "149.09"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "144.355"
         }
       ]
@@ -7265,7 +6377,7 @@
       "assetName": "AbbVie xStock",
       "assetClass": "equities",
       "price": "209.68",
-      "priceChangePct24h": "-1.755379388448471121",
+      "priceChangePct24h": "-2.831597222222221103",
       "marketCap": "356494057084.35004",
       "supportedNetworks": [
         {
@@ -7316,15 +6428,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "209.68"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "209.68"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "209.68"
         }
       ]
@@ -7336,7 +6440,7 @@
       "assetName": "Merck xStock",
       "assetClass": "equities",
       "price": "111.8",
-      "priceChangePct24h": "-0.7887214595758196",
+      "priceChangePct24h": "-1.279256612274397956",
       "marketCap": "275089043342.7",
       "supportedNetworks": [
         {
@@ -7387,15 +6491,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "111.8"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "111.8"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "111.8"
         }
       ]
@@ -7407,7 +6503,7 @@
       "assetName": "Pfizer xStock",
       "assetClass": "equities",
       "price": "25.34",
-      "priceChangePct24h": "-0.14634877937861034",
+      "priceChangePct24h": "-3.386036914496880347",
       "marketCap": "146361726259.92",
       "supportedNetworks": [
         {
@@ -7458,15 +6554,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "25.34"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "25.34"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "25.34"
         }
       ]
@@ -7478,7 +6566,7 @@
       "assetName": "Chevron xStock",
       "assetClass": "equities",
       "price": "190.81",
-      "priceChangePct24h": "0.656296959517027284",
+      "priceChangePct24h": "-2.584969528399148484",
       "marketCap": "361713980085.84",
       "supportedNetworks": [
         {
@@ -7529,15 +6617,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "190.81"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "190.81"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "190.81"
         }
       ]
@@ -7549,7 +6629,7 @@
       "assetName": "Home Depot xStock",
       "assetClass": "equities",
       "price": "297.9228",
-      "priceChangePct24h": "2.475890809843393722",
+      "priceChangePct24h": "-2.482436153349375438",
       "marketCap": "316188980032.1",
       "supportedNetworks": [
         {
@@ -7600,15 +6680,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "297.9228"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "297.9228"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "297.9228"
         }
       ]
@@ -7620,7 +6692,7 @@
       "assetName": "Procter & Gamble xStock",
       "assetClass": "equities",
       "price": "141.74",
-      "priceChangePct24h": "1.018147226655734086",
+      "priceChangePct24h": "-0.467532467532465617",
       "marketCap": "340953462358.75995",
       "supportedNetworks": [
         {
@@ -7671,15 +6743,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "141.74"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "141.74"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "141.74"
         }
       ]
@@ -7691,7 +6755,7 @@
       "assetName": "Mastercard xStock",
       "assetClass": "equities",
       "price": "492.85",
-      "priceChangePct24h": "2.285841752989896412",
+      "priceChangePct24h": "-1.712349681516409178",
       "marketCap": "437798128475.4",
       "supportedNetworks": [
         {
@@ -7742,15 +6806,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "492.85"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "492.85"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "492.85"
         }
       ]
@@ -7762,7 +6818,7 @@
       "assetName": "Eli Lilly xStock",
       "assetClass": "equities",
       "price": "1003.5613",
-      "priceChangePct24h": "-1.04741489090754733",
+      "priceChangePct24h": "-0.853256658395514114",
       "marketCap": "845772136520.7001",
       "supportedNetworks": [
         {
@@ -7813,15 +6869,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "1003.5613"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "1003.5613"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "1003.5613"
         }
       ]
@@ -7833,7 +6881,7 @@
       "assetName": "Visa xStock",
       "assetClass": "equities",
       "price": "324.62",
-      "priceChangePct24h": "2.360878925276919191",
+      "priceChangePct24h": "-1.879234229038872948",
       "marketCap": "606256906002",
       "supportedNetworks": [
         {
@@ -7884,15 +6932,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "324.62"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "324.62"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "324.62"
         }
       ]
@@ -7904,7 +6944,7 @@
       "assetName": "JPMorgan Chase xStock",
       "assetClass": "equities",
       "price": "297.72",
-      "priceChangePct24h": "0.290074703476159641",
+      "priceChangePct24h": "-1.200095462139038503",
       "marketCap": "809480399377.8",
       "supportedNetworks": [
         {
@@ -7955,15 +6995,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "297.72"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "297.72"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "297.72"
         }
       ]
@@ -7975,7 +7007,7 @@
       "assetName": "Johnson & Johnson xStock",
       "assetClass": "equities",
       "price": "226.73",
-      "priceChangePct24h": "0.059446136001159925",
+      "priceChangePct24h": "-2.020308863972912317",
       "marketCap": "532765260021.72",
       "supportedNetworks": [
         {
@@ -8026,15 +7058,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "226.73"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "226.73"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "226.73"
         }
       ]
@@ -8046,7 +7070,7 @@
       "assetName": "Exxon Mobil xStock",
       "assetClass": "equities",
       "price": "157.8665",
-      "priceChangePct24h": "0.199052997761502075",
+      "priceChangePct24h": "-2.48378964721398358",
       "marketCap": "599235011210.34",
       "supportedNetworks": [
         {
@@ -8097,15 +7121,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "157.8665"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "157.8665"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "157.8665"
         }
       ]
@@ -8117,7 +7133,7 @@
       "assetName": "UnitedHealth xStock",
       "assetClass": "equities",
       "price": "375.46",
-      "priceChangePct24h": "0.435446183647474531",
+      "priceChangePct24h": "-0.430734617149459034",
       "marketCap": "345076710631.92004",
       "supportedNetworks": [
         {
@@ -8168,15 +7184,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "375.46"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "375.46"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "375.46"
         }
       ]
@@ -8239,15 +7247,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "482.7"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "482.7"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "482.7"
         }
       ]
@@ -8259,7 +7259,7 @@
       "assetName": "Tesla xStock",
       "assetClass": "equities",
       "price": "418.57",
-      "priceChangePct24h": "-0.103782908951256219",
+      "priceChangePct24h": "1.954635075244482453",
       "marketCap": "1608764320142.85",
       "supportedNetworks": [
         {
@@ -8310,15 +7310,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "418.57"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "418.57"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "418.57"
         }
       ]
@@ -8330,7 +7322,7 @@
       "assetName": "Broadcom xStock",
       "assetClass": "equities",
       "price": "423.475",
-      "priceChangePct24h": "-2.263956979892450916",
+      "priceChangePct24h": "0.706954977310113627",
       "marketCap": "2035907319120",
       "supportedNetworks": [
         {
@@ -8381,15 +7373,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "423.475"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "423.475"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "423.475"
         }
       ]
@@ -8401,7 +7385,7 @@
       "assetName": "Alphabet xStock",
       "assetClass": "equities",
       "price": "395.2823",
-      "priceChangePct24h": "-1.768918300830137036",
+      "priceChangePct24h": "-1.36235753342378872",
       "marketCap": "4855870016923.2",
       "supportedNetworks": [
         {
@@ -8452,15 +7436,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "395.2823"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "395.2823"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "395.2823"
         }
       ]
@@ -8472,7 +7448,7 @@
       "assetName": "Meta xStock",
       "assetClass": "equities",
       "price": "610.4",
-      "priceChangePct24h": "2.253192430705425021",
+      "priceChangePct24h": "1.536662058908409143",
       "marketCap": "1547498998817.52",
       "supportedNetworks": [
         {
@@ -8523,15 +7499,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "610.4"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "610.4"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "610.4"
         }
       ]
@@ -8543,7 +7511,7 @@
       "assetName": "Amazon.com xStock",
       "assetClass": "equities",
       "price": "262.59",
-      "priceChangePct24h": "-2.291311078474179336",
+      "priceChangePct24h": "1.015002081886920153",
       "marketCap": "2933248601008.48",
       "supportedNetworks": [
         {
@@ -8594,15 +7562,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "262.59"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "262.59"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "262.59"
         }
       ]
@@ -8614,7 +7574,7 @@
       "assetName": "Microsoft xStock",
       "assetClass": "equities",
       "price": "419.6743",
-      "priceChangePct24h": "-0.34806540391775943",
+      "priceChangePct24h": "-1.851881853571378664",
       "marketCap": "3083691814324.48",
       "supportedNetworks": [
         {
@@ -8665,15 +7625,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "419.6743"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "419.6743"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "419.6743"
         }
       ]
@@ -8685,7 +7637,7 @@
       "assetName": "NVIDIA xStock",
       "assetClass": "equities",
       "price": "224.41",
-      "priceChangePct24h": "-2.866519459803932592",
+      "priceChangePct24h": "-2.908120393227794686",
       "marketCap": "5229360000000",
       "supportedNetworks": [
         {
@@ -8736,15 +7688,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "224.41"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "224.41"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "224.41"
         }
       ]
@@ -8756,7 +7700,7 @@
       "assetName": "Apple xStock",
       "assetClass": "equities",
       "price": "299.846",
-      "priceChangePct24h": "0.654836648814707467",
+      "priceChangePct24h": "-1.121822322533399065",
       "marketCap": "4308095261920",
       "supportedNetworks": [
         {
@@ -8807,15 +7751,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "299.846"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "299.846"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "299.846"
         }
       ]
@@ -8823,5 +7759,5 @@
   ],
   "jupiterSyncedAt": "2026-05-09T18:48:33.090Z",
   "xstocksSyncedAt": "2026-05-09T18:48:36.039Z",
-  "hourlyRollAt": "2026-11-25T19:40:46.709Z"
+  "hourlyRollAt": "2026-12-15T17:26:25.047Z"
 }

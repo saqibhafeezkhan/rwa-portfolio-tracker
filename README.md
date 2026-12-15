@@ -40,15 +40,14 @@ scripts/            # One-off sync and maintenance scripts
 
 ## Prerequisites
 
-- Node.js 18+ recommended
-- npm or pnpm
+- Bun 1.x recommended
 
 ## Getting started
 
 1. Install dependencies:
 
 ```bash
-npm install
+bun install
 ```
 
 2. Create a local environment file if you plan to use live wallet or price providers:
@@ -63,13 +62,13 @@ cp .env.example .env.local
 3. Validate the asset manifests:
 
 ```bash
-npm run validate:data
+bun run validate:data
 ```
 
 4. Start the development server:
 
 ```bash
-npm run dev
+bun run dev
 ```
 
 5. Open http://localhost:3000 in your browser.
@@ -96,24 +95,24 @@ five minutes.
 ## Tests
 
 ```bash
-npm test              # node:test unit tests
-npm run validate:data # validate every manifest contract address
+bun test              # bun:test unit tests
+bun run validate:data # validate every manifest contract address
 ```
 
 ## Available scripts
 
 ```bash
-npm run dev            # Start the Next.js development server
-npm run build          # Validate manifests + create a production build
-npm run start          # Start the production server
-npm test               # Run unit tests
-npm run validate:data  # Validate manifest contract addresses
-npm run sync:ondo      # Sync ONDO asset manifests
-npm run sync:backed  # Sync backed assets data
-npm run migrate:hourly  # Migrate hourly price history
-npm run jupiter:backed  # Populate Jupiter-backed price data
-npm run uniswap:gold    # Sync Uniswap gold price data
-npm run sync:usyc        # Sync USYC stats
+bun run dev            # Start the Next.js development server
+bun run build          # Validate manifests + create a production build
+bun run start          # Start the production server
+bun test               # Run unit tests
+bun run validate:data  # Validate manifest contract addresses
+bun run sync:ondo      # Sync ONDO asset manifests
+bun run sync:backed  # Sync backed assets data
+bun run migrate:hourly  # Migrate hourly price history
+bun run jupiter:backed  # Populate Jupiter-backed price data
+bun run uniswap:gold    # Sync Uniswap gold price data
+bun run sync:usyc        # Sync USYC stats
 ```
 
 ## API and data flow
@@ -122,12 +121,12 @@ npm run sync:usyc        # Sync USYC stats
 - Wallet balances are fetched through API routes under the app/api directory.
 - `/api/ondo/ticker` is cached for 60s and coalesces provider calls; provider-priced manifests refresh in the background after the response (throttled to five minutes).
 - Hourly history and 24h changes are appended by `POST /api/cron/hourly-prices`; schedule it hourly with `Authorization: Bearer $CRON_SECRET`.
-- `npm run validate:data` (also run before builds) rejects malformed EVM/Solana addresses so tokens cannot silently disappear from holdings.
+- `bun run validate:data` (also run before builds) rejects malformed EVM/Solana addresses so tokens cannot silently disappear from holdings.
 - Asset manifests and protocol metadata live under the data directory and are used to shape the UI.
 
 ## Deployment
 
-This app is well suited for deployment on Vercel or any Node.js-capable hosting provider. Make sure your environment variables are configured in the deployment environment before enabling live data features.
+This app is well suited for deployment on Vercel or any Bun/Node.js-capable hosting provider. Make sure your environment variables are configured in the deployment environment before enabling live data features.
 
 ## Notes
 

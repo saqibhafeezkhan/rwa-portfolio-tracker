@@ -1,11 +1,11 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 /**
  * Paginates https://api.backed.fi/api/v2/public/assets and writes
  * data/backed-assets.json aligned with data/ondo-assets.json shape.
  *
  * Fields absent from Backed (price, 24h change, market cap, asset class) → null (never "").
  *
- * Run: node scripts/sync-backed-assets.mjs
+ * Run: bun scripts/sync-backed-assets.mjs
  */
 
 import { writeFileSync, readFileSync, existsSync } from 'fs';

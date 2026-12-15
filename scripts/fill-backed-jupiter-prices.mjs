@@ -1,10 +1,10 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 /**
  * Reads data/backed-assets.json:
  * 1) Jupiter (chain 900 mints) for price + mcap when available
  * 2) api.xstocks.fi …/assets/{symbol}/price-data for remaining null prices
  *
- * Run: npm run jupiter:backed
+ * Run: bun run jupiter:backed
  */
 
 import { readFileSync, writeFileSync } from 'fs';

@@ -1,10 +1,10 @@
 {
-  "lastUpdatedAt": "2026-11-25T19:42:35.064Z",
+  "lastUpdatedAt": "2026-12-15T17:26:16.245Z",
   "networksSyncedAt": "2026-06-01T00:00:00.000Z",
-  "priceUpdateCursor": 0,
+  "priceUpdateCursor": 2,
   "centrifugeApiCallsAt": [
-    "2026-11-25T19:42:35.064Z",
-    "2026-11-25T19:42:35.064Z"
+    "2026-12-15T17:26:16.245Z",
+    "2026-12-15T17:26:16.245Z"
   ],
   "assets": [
     {
@@ -13,7 +13,7 @@
       "iconSrc": "https://coin-images.coingecko.com/coins/images/70445/large/JTRSY.png",
       "assetName": "Janus Henderson Anemoy Treasury Fund",
       "assetClass": "cash-equivalent",
-      "price": "1.123367295015588036",
+      "price": "1.125133062711041015",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -25,20 +25,12 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "1.123367295015588036"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "1.123367295015588036"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "1.123367295015588036"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "1.125133062711041015"
         }
       ],
-      "lastCentrifugeQuoteAt": "2026-11-25T19:40:36.548Z",
-      "lastQuoteChangePct": "0"
+      "lastCentrifugeQuoteAt": "2026-12-15T17:26:16.245Z",
+      "lastQuoteChangePct": "0.15718525038852055"
     },
     {
       "symbol": "JAAA",
@@ -46,7 +38,7 @@
       "iconSrc": "https://coin-images.coingecko.com/coins/images/70446/large/jaaa.png",
       "assetName": "Janus Henderson Anemoy AAA CLO Fund Token",
       "assetClass": "fixed-income",
-      "price": "1.058093674038489180",
+      "price": "1.060721376663044814",
       "priceChangePct24h": null,
       "marketCap": null,
       "supportedNetworks": [
@@ -58,20 +50,12 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "1.058093674038489180"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "1.058093674038489180"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
-          "price": "1.058093674038489180"
+          "at": "2026-12-15T17:26:25.047Z",
+          "price": "1.060721376663044814"
         }
       ],
-      "lastCentrifugeQuoteAt": "2026-11-25T19:42:35.064Z",
-      "lastQuoteChangePct": "0"
+      "lastCentrifugeQuoteAt": "2026-12-15T17:26:16.245Z",
+      "lastQuoteChangePct": "0.2483430993898937"
     },
     {
       "symbol": "ACRDX",
@@ -91,15 +75,7 @@
       ],
       "hourlyPriceHistory": [
         {
-          "at": "2026-11-25T19:37:09.825Z",
-          "price": "1.017609895601983981"
-        },
-        {
-          "at": "2026-11-25T19:39:32.315Z",
-          "price": "1.017609895601983981"
-        },
-        {
-          "at": "2026-11-25T19:40:46.709Z",
+          "at": "2026-12-15T17:26:25.047Z",
           "price": "1.017609895601983981"
         }
       ],
@@ -107,5 +83,5 @@
       "lastQuoteChangePct": "0"
     }
   ],
-  "centrifugePricesUpdatedAt": "2026-11-25T19:42:35.064Z"
+  "centrifugePricesUpdatedAt": "2026-12-15T17:26:16.245Z"
 }

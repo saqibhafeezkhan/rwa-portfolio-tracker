@@ -1,10 +1,10 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 /**
  * Refresh tokenized-gold USD prices via Uniswap quote API.
  * Requires UNISWAP_API_KEY in environment (e.g. from .env.local).
  *
- * Run: npm run uniswap:gold
- * Or:  node --env-file=.env.local scripts/sync-uniswap-gold-prices.mjs
+ * Run: bun run uniswap:gold
+ * Or:  bun --env-file=.env.local scripts/sync-uniswap-gold-prices.mjs
  */
 
 import { readFileSync, writeFileSync, existsSync } from 'fs';
